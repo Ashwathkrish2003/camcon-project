@@ -1,0 +1,42 @@
+{
+  "users": [
+    {
+      "_id": "699fd833613b3139647bb904",
+      "collegeEmail": "test@college.com"
+    },
+    {
+      "_id": "69a00c35d564ae6afd0aecef",
+      "collegeEmail": "ashwath@msajce-edu.in"
+    },
+    {
+      "_id": "69a016bb89af8c9297ca7332",
+      "collegeEmail": "311822104007@msajce-edu.in"
+    },
+    {
+      "_id": "69a016d389af8c9297ca7335",
+      "collegeEmail": "311822104001@msajce-edu.in"
+    },
+    {
+      "_id": "69a01f744cae7691328773cc",
+      "collegeEmail": "311822104026@msajce-edu.in"
+    }
+  ],
+  "allowed": [
+    {
+      "_id": "69a0141b771da73065e7f2c4",
+      "collegeEmail": "311822104007@msajce-edu.in"
+    },
+    {
+      "_id": "69a0142e771da73065e7f2c6",
+      "collegeEmail": "311822104005@msajce-edu.in"
+    },
+    {
+      "_id": "69a01444771da73065e7f2c8",
+      "collegeEmail": "311822104027@msajce-edu.in"
+    },
+    {
+      "_id": "69a01457771da73065e7f2ca",
+      "collegeEmail": "311822104026@msajce-edu.in"
+    }
+  ]
+}
